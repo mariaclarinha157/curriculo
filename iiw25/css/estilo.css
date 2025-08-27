@@ -1,0 +1,38 @@
+*{
+margin: 0;
+padding: 0;
+
+}
+header{
+background-color:rgb(147, 76, 168);
+width: 40%;
+
+}
+main{
+    display: flex;
+}
+.esquerda{
+    width: 40%;
+    background-color: rgb(147, 76, 168);
+}
+a{
+    text-decoration: none;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+img{
+    width: 10%;
+    border-radius: 15px;
+    border: 2px solid black
+}
+h4{
+color:white;
+
+}
+.direita{
+width: 60%;
+}
+#cor{
+color: rgb(147, 76, 168);
+}
